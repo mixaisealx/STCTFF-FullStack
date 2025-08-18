@@ -1,0 +1,50 @@
+.error404page_body_class {
+	height: auto;
+	background: linear-gradient(180deg, #A0FFAF 20%, #44B15C 100%) no-repeat center center fixed;
+	background-size: cover;
+}
+
+.error404page_body_class::before {
+	position: fixed;
+	content: "";
+	z-index: -1;
+	bottom: 0;
+	right: 0;
+	width: 35ch;
+	height: 100%;
+	background: linear-gradient(to bottom right, transparent 49%, #44B15C 49.5%);
+}
+
+#error404page_section {
+	margin-top: 5ex;
+	padding: 1.5em;
+}
+
+#error404page_title_second {
+	display:flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.error404page_second_logo {
+	height: 3em;
+}
+
+#error404page_button_gomain {
+	height: 2em;
+	padding-left: 2ch;
+	padding-right: 2ch;
+	background-color: #142c72;
+	color: white;
+	border: 0.1em solid black;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+#error404page_button_gomain:hover {
+	background-color: #294392;
+}
+
+#error404page_button_gomain:active {
+	background-color: #142c72;
+}

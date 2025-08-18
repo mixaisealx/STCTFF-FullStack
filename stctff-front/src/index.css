@@ -1,0 +1,10 @@
+html {
+	font-family: "Inter", sans-serif;
+	font-size: 12pt;
+	height: 100%;
+	min-width: 42ch;
+}
+
+body {
+	margin: 0;
+}
